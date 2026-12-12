@@ -450,6 +450,14 @@ async function main() {
     },
   });
 
+  // Two lines already in the cart so the checkout flow can be demoed immediately.
+  await prisma.cartItem.createMany({
+    data: [
+      { userId: demo.id, productId: bySlug.get("aura-studio-headphones")!, quantity: 1 },
+      { userId: demo.id, productId: bySlug.get("tactile-mechanical-keyboard")!, quantity: 1 },
+    ],
+  });
+
   console.log(`Seeded ${products.length} products, ${reviews.length} reviews and 4 orders.`);
   console.log("  Shopper: demo@shopsphere.app / demo12345");
   console.log("  Admin:   admin@shopsphere.app / admin12345");
