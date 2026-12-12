@@ -2,7 +2,7 @@
 
 ## Links
 
-- **Live app:** _add Vercel URL_
+- **Live app:** https://codealpha-shopsphere.vercel.app
 - **Repository:** https://github.com/AbdullahZafar9/CodeAlpha_ShopSphere
 - **Shopper demo:** `demo@shopsphere.app` / `demo12345`
 - **Admin demo:** `admin@shopsphere.app` / `admin12345`
@@ -23,7 +23,7 @@
 > The detail I'm happiest with: stock is decremented with a conditional update inside the checkout
 > transaction, so two shoppers can't buy the last item at the same time.
 >
-> Try it: _live URL_ (demo@shopsphere.app / demo12345)
+> Try it: https://codealpha-shopsphere.vercel.app (demo@shopsphere.app / demo12345)
 > Code: https://github.com/AbdullahZafar9/CodeAlpha_ShopSphere
 >
 > #CodeAlpha #FullStack #NextJS #PostgreSQL #Prisma #Ecommerce #WebDevelopment

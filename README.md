@@ -6,7 +6,7 @@ reviews. A separate admin area covers products, stock and order fulfilment.
 
 Built for **Task 1 — E-commerce Store** of the CodeAlpha Full Stack Development Internship.
 
-- **Live app:** _add Vercel URL_
+- **Live app:** https://codealpha-shopsphere.vercel.app
 - **Shopper demo:** `demo@shopsphere.app` / `demo12345`
 - **Admin demo:** `admin@shopsphere.app` / `admin12345`
 - **Repo:** https://github.com/AbdullahZafar9/CodeAlpha_ShopSphere
